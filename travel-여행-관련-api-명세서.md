@@ -6,7 +6,7 @@
 | :----: | :----: | :----: |
 | GET | /travel | 유저 기간 별 여행 조회 |
 | POST | /travel | 유저 여행 생성 |
-| GET | /travel/:inviteCode | 여행 참여, 여행 정보 조회 |
+| GET | /travel/group/:inviteCode | 여행 참여, 여행 정보 조회 |
 | GET | /travel/:groupId | 여행 정보 조회 |
 | POST | /travel/:groupId | 여행에 멤버 추가 |
 | PATCH | /travel/:groupId | 여행 편집 |
@@ -201,7 +201,7 @@
 </div>
 </details>
 
-#### [GET] /travel/:inviteCode
+#### [GET] /travel/group/:inviteCode
 
 <details>
 <summary>명세서 보기</summary>
@@ -233,7 +233,7 @@
 		"success" : true,
 		"message" : "참여 코드로 여행 찾기 성공",
 		"data": {
-			"groupId" : "w3lsdlfj",
+			"groupId" : "w3lsdl",
 			"travelName": "두리번 강릉 여행",
 			"host": "김민영",
 			"destination": "강릉",
@@ -254,14 +254,258 @@
 }
 ```
 
-#### 실패 - 400 Bad Request
+#### 실패 - 404 Not Found
 ``` json
 {
-    "status": 400,
+    "status": 404,
     "success": false,
-    "message": "필요한 값이 없습니다"
+    "message": "Not Found"
 }
 ```
 </div>
 </details>
 
+#### [GET] /travel/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `travelName` | `String` | 여행 이름 |
+| `startDatee` | `String` | 여행 시작 날짜 |
+| `endDate` | `String` | 여행 종료 날짜 |
+| `destination` | `String` | 목적지 |
+| `members` | `Array` | 멤버 이름, 프로필 이미지 저장 배열 |
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "여행 정보 조회 성공",
+    "data": {
+        "travelName": "두리번 강릉 여행",
+        "startDate": "2021-07-01T15:00:00.000Z",
+        "endDate": "2021-07-03T15:00:00.000Z",
+        "destination": "강릉",
+        "members": [
+            {
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            },
+            {
+                "name": "정설희",
+                "profileImage": "http://k.kakaocdn.net/dn/cvZIF1/btq6nAPQVg9/RSNRYJ9Idl7pwbGLLNbxgK/img_640x640.jpg"
+            },
+            {
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            }
+        ]
+    }
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 404 그룹 id Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "Not Found"
+}
+```
+#### 실패 - 400 Bad Request
+``` json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+
+#### [POST] /travel/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `_id` | `ObjectId`| 여행 그룹 고유 id |
+| `members` | `Array` | 여행 멤버 id, 이름, 프로필 이미지 저장 배열 |
+| `schedules` | `ObjectId` | 여행 일정 DB 고유 id |
+| `boards` | `ObjectId` | 여행 보드 DB 고유 id |
+| `wishes` | `ObjectId` | 여행 위시리스트 DB 고유 id |
+| `inviteCode` | `String` | 여행 그룹 참여 코드 |
+| `travelName` | `String` | 여행 이름 |
+| `destination` | `String` | 목적지 |
+| `startDate` | `String` | 여행 출발 날짜 |
+| `endDate` | `String` | 여행 종료 날짜 |
+| `image` | `String` | 여행 대표 이미지 |
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "여행 참여 성공",
+    "data": {
+        "members": [
+            {
+                "_id": "60e350f58409e94d5ac2bf7c",
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            }
+        ],
+        "_id": "60e449a7dec4931ad5864094",
+        "schedules": "60e9d133c190457cdfc08a72",
+        "boards": "60e6b5c5e7278461c846ab58",
+        "wishes": null,
+        "host": "60e350f58409e94d5ac2bf7c",
+        "inviteCode": "HnS3uK",
+        "travelName": "방탈출 갈기는 여행",
+        "destination": "홍대",
+        "startDate": "2023-07-09T15:00:00.000Z",
+        "endDate": "2023-02-10T15:00:00.000Z",
+        "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
+        "__v": 0
+    }
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 404 id Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "Not Found"
+}
+```
+#### 실패 - 400 Bad Request
+``` json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+</div>
+</details>
+
+#### [PATCH] /travel/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Request-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `travelName` | `String`| 여행 이름 |
+| `destination` | `String` | 목적지 |
+| `startDate` | `String` | 여행 시작 날짜 |
+| `endDate` | `String` | 여행 종료 날짜 |
+| `imageIndex` | `Number` | 여행 대표 이미지 선택한 순서 (0-index) |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `travelName` | `String` | 여행 이름 |
+| `destination` | `String` | 목적지 |
+| `startDate` | `String` | 여행 출발 날짜 |
+| `endDate` | `String` | 여행 종료 날짜 |
+| `image` | `String` | 여행 대표 이미지 |
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "여행 수정 성공",
+    "data": {
+        "travelName": "두리번 회고 여행",
+        "destination": "강릉 바닷가",
+        "startDate": "2021-07-21T00:00:00.000Z",
+        "endDate": "2021-07-24T00:00:00.000Z",
+        "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png"
+    }
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 404 id Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "Not Found"
+}
+```
+#### 실패 - 400 Bad Request
+``` json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+</div>
+</details>
