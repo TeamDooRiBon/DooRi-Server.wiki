@@ -3,7 +3,7 @@
 
 | Route | 설명 | 링크 |
 | :-----: | :-----: | :-----: |
-| /travel | 여행 그룹 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server.wiki.git) |
+| /travel | 여행 그룹 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/travel-%EC%97%AC%ED%96%89-%EA%B4%80%EB%A0%A8-api-%EB%AA%85%EC%84%B8%EC%84%9C) |
 | /auth/user | 카카오 로그인 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8-api-%EB%AA%85%EC%84%B8%EC%84%9C) |
 | /schedule | 여행 그룹 내 일정 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server.wiki.git)|
 | /board | 여행 보드 관련 api | |
