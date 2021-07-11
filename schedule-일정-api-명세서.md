@@ -332,3 +332,77 @@
 ```
 </div>
 </details>
+
+#### [GET] /schedule/daily/:groupId/:date
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `data` | `Array` | 삭제된 일정 일자의 모든 일정 정보들 |
+| `_id` | `ObjectId` | 일정 id |
+| `startTime`| `String` | 일정 시작 시각 |
+| `title` | `String` | 일정 제목 |
+| `memo` | `String` | 메모 |
+
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "일정 조회 성공",
+    "data": [
+        {
+            "_id": "60e5ea30cbc5d4346a1f7919",
+            "startTime": "2021-7-6-1:0",
+            "title": "속초로 이동",
+            "memo": "강릉에서 속초로 이동하기"
+        },
+        {
+            "_id": "60e5fe32f485363736b52b5b",
+            "startTime": "2021-7-6-2:54",
+            "title": "국밥 먹기",
+            "memo": ""
+        },
+        {
+            "_id": "60e6a4fec87f3d3bd2060b3b",
+            "startTime": "2021-7-6-3:54",
+            "title": "카페",
+            "memo": "일기장 챙기기"
+        }
+    ]
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 400 Bad Request
+``` json
+{
+	"status": 404,
+	"success": false,
+	"message": "필요한 값이 없습니다"
+}
+```
+</div>
+</details>
