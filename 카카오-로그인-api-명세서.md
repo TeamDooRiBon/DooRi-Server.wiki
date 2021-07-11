@@ -46,7 +46,7 @@
 | `access_token` | `String` | kakao access token |
 | `refresh_token` | `String` | kakao refresh token |
 
-> 카카오 액세스 토큰 만료시 유저의 refresh token 으로 갱신해서 다시 반환합니다.
+> 카카오 액세스 토큰 만료시 유저의 refresh token이 1개월 미만으로 남았다면 갱신해서 다시 반환합니다.
 
 #### 성공
 
