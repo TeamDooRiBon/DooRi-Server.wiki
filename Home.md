@@ -107,6 +107,31 @@
 </div>
 </details>
 
+#### Tendency.ts
+
+<details>
+<summary>Tendency 모델</summary>
+<div markdown="1">       
+
+| 필드 | type | 비고 | required |
+| :-----: | :-----: | :-----: |:----:|
+| _id | ObjectId | 그룹 성향 결과 고유 아이디 | |
+| count | Array - Number | 성향 테스트 질문 별 답변 카운팅 저장 배열 | |
+| tendency | Array | 멤버 별 성향 테스트 결과 저장 배열 | |
+
+#### tendency 배열 내부
+
+| 필드 | type | 비고 | required |
+| :-----: | :-----: | :-----: |:----:|
+|  member | ObjectId | 유저 고유 id | true |
+| title | String | 성향 결과 이름 | true |
+| tag | Array - Stirng | 해시태그 배열 | true |
+| resultImage | String | 성향 결과 이미지 | true |
+| thumbnail | String | 성향 썸네일 일러스트 이미지 | true |
+
+</div>
+</details>
+
 #### Wish.ts
 
 <details>
