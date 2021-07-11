@@ -90,7 +90,7 @@
 </div>
 </details>
 
-#### [GET] /schedule/:groupId/:scheduleId
+#### [GET] /board/:groupd/:tag
 
 <details>
 <summary>명세서 보기</summary>
