@@ -12,6 +12,11 @@
 | /image | 여행 이미지 관련 api | |
 | /user/mypage | 유저 개인 마이 페이지 api | |
 
+### 📌 공통 Request-Header
+| Name | Type | 비고 |
+| :-----: | :-----: | :-----: |
+|`Content-Type` | String | `application/json` |
+
 ### 📌 Model
 #### User.ts
 
