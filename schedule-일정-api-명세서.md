@@ -101,9 +101,12 @@
 | `name` | `String` | 작성자 이름 |
 | `profileImage` | `String` | 작성자 프로필 이미지 |
 | `createdAt` | `String` | 작성 일자 |
+| `title` | `String` | 일정 제목 |
 | `createdAt` | `String` | 작성 일자 |
-| `createdAt` | `String` | 작성 일자 |
-
+| `startTime`| `String` | 일정 시작 시각 |
+| `endTime` | `String` | 일정 끝 시각 |
+| `location` | `String` | 일정 위치 |
+| `memo` | `String` | 메모 |
 
 #### 성공
 
