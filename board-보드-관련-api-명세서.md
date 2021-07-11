@@ -1,6 +1,6 @@
 ### 📌 Base URI :
 
-#### /shcedule
+#### /board
 
 | method | route | info | 사용뷰 | 
 | :----: | :----: | :----: | :----: |
