@@ -102,21 +102,14 @@
 | :-----: | :-----: | :-----: |
 | `x-auth-token` | `String` | user jwt token |
 
-### Respone-Body
+### Response-Body
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
+| `data` | `Array` | 해당 태그의 모든 보드들 |
 | `_id` | `ObjectId` | 일정 id |
-| `writer`| `Array` | 작성자 이름, 작성자 프로필 이미지 저장 배열 |
 | `name` | `String` | 작성자 이름 |
-| `profileImage` | `String` | 작성자 프로필 이미지 |
-| `createdAt` | `String` | 작성 일자 |
-| `title` | `String` | 일정 제목 |
-| `createdAt` | `String` | 작성 일자 |
-| `startTime`| `String` | 일정 시작 시각 |
-| `endTime` | `String` | 일정 끝 시각 |
-| `location` | `String` | 일정 위치 |
-| `memo` | `String` | 메모 |
+| `content`| `String` | 보드 내용 |
 
 #### 성공
 
@@ -124,20 +117,24 @@
 {
     "status": 200,
     "success": true,
-    "message": "일정 조회 성공",
-    "data": {
-        "_id": "60ea953a29a2043dfc912d1f",
-        "writer": {
+    "message": "그룹별 보드 조회 성공",
+    "data": [
+        {
+            "_id": "60e6b5c5e7278461c846ab58",
             "name": "채정아",
-            "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            "content": "알아줘 제발"
         },
-        "createdAt": "2021-7-11-6:52",
-        "tilte": "김포공항 앞에서 모이기",
-        "startTime": "2021-7-5-10:00",
-        "endTime": "2021-7-5-12:00",
-        "location": "서울특별시 강서구",
-        "memo": "2304 버스 정류장 찾아보기"
-    }
+        {
+            "_id": "60e6b5c5e7278461c846ab58",
+            "name": "채정아",
+            "content": "알아줄거지?"
+        },
+        {
+            "_id": "60e6b5c5e7278461c846ab58",
+            "name": "채정아",
+            "content": "알아줄거 다 알아"
+        }
+    ]
 }
 ```
 
