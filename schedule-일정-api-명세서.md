@@ -32,6 +32,15 @@
 | `location` | `String` | 일정 위치 |
 | `memo` | `String` | 메모 |
 
+```json
+{
+		"title" : "카페",
+                "startTime" : "2021-07-05T04:54:00.000+00:00",
+		"endTime" : "2021-07-06T20:04:00.000+00:00",
+		"location" : "해변가",
+		"memo" : "일기장 수첩 챙기기"
+}
+```
 ### Response-Body
 
 | Name | Type | Description |
@@ -187,6 +196,17 @@
 | `endTime` | `Date` | 일정 끝 시각 |
 | `location` | `String` | 일정 위치 |
 | `memo` | `String` | 메모 |
+
+```json
+{
+		"title" : "카페",
+                "startTime" : "2021-07-05T04:54:00.000+00:00",
+		"endTime" : "2021-07-06T20:04:00.000+00:00",
+		"location" : "해변가",
+		"memo" : "일기장 수첩 챙기기"
+}
+
+```
 
 ### Response-Body
 
