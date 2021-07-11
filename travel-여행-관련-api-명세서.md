@@ -5,11 +5,11 @@
 | method | route | info | 사용뷰 | 
 | :----: | :----: | :----: | :----: |
 | GET | /travel | 유저 기간 별 여행 조회 | 메인 뷰 |
-| POST | /travel | 유저 여행 생성 |
-| GET | /travel/group/:inviteCode | 여행 참여, 여행 정보 조회 |
-| GET | /travel/:groupId | 여행 정보 조회 |
-| POST | /travel/:groupId | 여행 참여, 여행에 멤버 추가 |
-| PATCH | /travel/:groupId | 여행 편집 |
+| POST | /travel | 유저 여행 생성 | 여행 생성 뷰 |
+| GET | /travel/group/:inviteCode | 여행 참여, 여행 정보 조회 | 참여하는 여행 정보가 맞나요? 뷰 |
+| GET | /travel/:groupId | 여행 정보 조회 | 
+| POST | /travel/:groupId | 여행 참여, 여행에 멤버 추가 | 참여코드 입력 후 홈으로 이동 시 |
+| PATCH | /travel/:groupId | 여행 편집 | 여행 편집 뷰 |
 
 #### [GET] /travel
 
