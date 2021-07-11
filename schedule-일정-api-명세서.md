@@ -312,6 +312,16 @@
 }
 ```
 
+#### 실패 - 404 not found
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "not found"
+}
+```
+
 #### 실패 - 400 Bad Request
 ``` json
 {
