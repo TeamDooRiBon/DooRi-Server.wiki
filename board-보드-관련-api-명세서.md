@@ -31,21 +31,16 @@
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
-| `title` | `String` | 일정 제목 |
-| `startTime`| `Date` | 일정 시작 시각 |
-| `endTime` | `Date` | 일정 끝 시각 |
-| `location` | `String` | 일정 위치 |
-| `memo` | `String` | 메모 |
+| `content` | `String` | 보드 내용 |
 
 ### Response-Body
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
-| `data` | `Array` | 생성된 일정 일자의 모든 일정 정보들 |
+| `data` | `Array` | 해당 태그의 모든 보드들 |
 | `_id` | `ObjectId` | 일정 id |
-| `startTime`| `String` | 일정 시작 시각 |
-| `title` | `String` | 일정 제목 |
-| `memo` | `String` | 메모 |
+| `name` | `String` | 작성자 이름 |
+| `content`| `String` | 보드 내용 |
 
 #### 성공
 
@@ -53,25 +48,22 @@
 {
     "status": 200,
     "success": true,
-    "message": "스케쥴 생성 성공",
+    "message": "보드 추가 성공",
     "data": [
         {
-            "_id": "60e5ea30cbc5d4346a1f7919",
-            "startTime": "2021-7-6-1:0",
-            "title": "속초로 이동",
-            "memo": "강릉에서 속초로 이동하기"
+            "_id": "60e6b5c5e7278461c846ab58",
+            "name": "채정아",
+            "content": "알아줘 제발"
         },
         {
-            "_id": "60e5fe32f485363736b52b5b",
-            "startTime": "2021-7-6-2:54",
-            "title": "국밥 먹기",
-            "memo": ""
+            "_id": "60e6b5c5e7278461c846ab58",
+            "name": "채정아",
+            "content": "알아줄거지?"
         },
         {
-            "_id": "60e6a4fec87f3d3bd2060b3b",
-            "startTime": "2021-7-6-3:54",
-            "title": "카페",
-            "memo": "일기장 챙기기"
+            "_id": "60e6b5c5e7278461c846ab58",
+            "name": "채정아",
+            "content": "알아줄거 다 알아"
         }
     ]
 }
