@@ -324,6 +324,7 @@
 | `data` | `Array` | 삭제된 일정 일자의 모든 일정 정보들 |
 | `_id` | `ObjectId` | 일정 id |
 | `startTime`| `String` | 일정 시작 시각 |
+| `formatTime` | `String` | 날짜-시간 형식 포맷 변환 |
 | `title` | `String` | 일정 제목 |
 | `memo` | `String` | 메모 |
 
@@ -336,22 +337,25 @@
     "message": "일정 삭제 완료",
     "data": [
         {
-            "_id": "60e5ea30cbc5d4346a1f7919",
-            "startTime": "2021-7-6-1:0",
-            "title": "속초로 이동",
-            "memo": "강릉에서 속초로 이동하기"
-        },
-        {
-            "_id": "60e5fe32f485363736b52b5b",
-            "startTime": "2021-7-6-2:54",
-            "title": "국밥 먹기",
+            "_id": "60ec81691c4f661e8147bce7",
+            "startTime": "2021-07-05T12:30:00.000Z",
+            "formatTime": "2021-7-5-12:30",
+            "title": "점심 먹기",
             "memo": ""
         },
         {
-            "_id": "60e6a4fec87f3d3bd2060b3b",
-            "startTime": "2021-7-6-3:54",
-            "title": "카페",
-            "memo": "일기장 챙기기"
+            "_id": "60ec81871c4f661e8147bcee",
+            "startTime": "2021-07-05T14:30:00.000Z",
+            "formatTime": "2021-7-5-14:30",
+            "title": "강릉 바다 가기",
+            "memo": "카메라 챙기기"
+        },
+        {
+            "_id": "60ec8565e8f5c6c4d0ae1595",
+            "startTime": "2021-07-05T16:30:00.000Z",
+            "formatTime": "2021-7-6-16:30",
+            "title": "쉬기",
+            "memo": "사진 찍자"
         }
     ]
 }
