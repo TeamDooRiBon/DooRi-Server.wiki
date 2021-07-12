@@ -127,7 +127,8 @@
 |  member | ObjectId | 유저 고유 id | true |
 | title | String | 성향 결과 이름 | true |
 | tag | Array - Stirng | 해시태그 배열 | true |
-| resultImage | String | 성향 결과 이미지 | true |
+| iOSResultImage | String | 성향 결과 이미지 - iOS | true |
+| aOSResultImage | String | 성향 결과 이미지 - aOS | true |
 | thumbnail | String | 성향 썸네일 일러스트 이미지 | true |
 
 </div>
