@@ -295,10 +295,10 @@
     "success": true,
     "message": "여행 정보 조회 성공",
     "data": {
-        "travelName": "두리번 강릉 여행",
-        "startDate": "2021-07-01T15:00:00.000Z",
-        "endDate": "2021-07-03T15:00:00.000Z",
-        "destination": "강릉",
+        "travelName": "두리번 제주도 여행",
+        "startDate": "2021-8-21-0:0",
+        "endDate": "2021-8-24-0:0",
+        "destination": "제주도",
         "members": [
             {
                 "name": "채정아",
@@ -306,10 +306,6 @@
             },
             {
                 "name": "정설희",
-                "profileImage": "http://k.kakaocdn.net/dn/cvZIF1/btq6nAPQVg9/RSNRYJ9Idl7pwbGLLNbxgK/img_640x640.jpg"
-            },
-            {
-                "name": "채정아",
                 "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
             }
         ]
@@ -460,6 +456,17 @@
 | `endDate` | `String` | 여행 종료 날짜 |
 | `imageIndex` | `Number` | 여행 대표 이미지 선택한 순서 (0-index) |
 
+``` json
+{
+	"travelName": "두리번 회고 여행",
+	"destination": "강릉 바닷가",
+	"startDate": "2021-07-21", 
+	"endDate": "2021-07-24",
+	"imageIndex": 4
+}
+
+```
+
 ### Respone-Body
 
 | Name | Type | Description |
@@ -480,9 +487,9 @@
     "data": {
         "travelName": "두리번 회고 여행",
         "destination": "강릉 바닷가",
-        "startDate": "2021-07-21T00:00:00.000Z",
-        "endDate": "2021-07-24T00:00:00.000Z",
-        "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png"
+        "startDate": "2021-7-21-0:0",
+        "endDate": "2021-7-24-0:0",
+        "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/5.png"
     }
 }
 ```
