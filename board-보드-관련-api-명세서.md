@@ -95,7 +95,7 @@
 </div>
 </details>
 
-#### [GET] /board/:groupd/:tag
+#### [GET] /board/:groupId/:tag
 
 <details>
 <summary>명세서 보기</summary>
