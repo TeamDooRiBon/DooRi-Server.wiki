@@ -16,6 +16,12 @@
 <summary>명세서 보기</summary>
 <div markdown="1">       
 
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+
 ### Request-Header
 
 | Name | Type | Description | 
@@ -106,12 +112,14 @@
 
 <details>
 <summary>명세서 보기</summary>
-<div markdown="1">       
+<div markdown="1">  
+     
 ### Params 
 
 | Name | Description |
 | :---: | :---: |
-| `scheduleId` | 일정 개별 id |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `scheduleId` | 개별 일정 고유 id |
 
 ### Request-Header
 
@@ -185,6 +193,13 @@
 <details>
 <summary>명세서 보기</summary>
 <div markdown="1">       
+
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `scheduleId` | 개별 일정 고유 id |
 
 ### Request-Header
 
@@ -280,6 +295,13 @@
 <summary>명세서 보기</summary>
 <div markdown="1">       
 
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `scheduleId` | 개별 일정 고유 id |
+
 ### Request-Header
 
 | Name | Type | Description | 
@@ -362,7 +384,14 @@
 
 <details>
 <summary>명세서 보기</summary>
-<div markdown="1">       
+<div markdown="1">  
+     
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `date` | 찾으려는 날짜 (2021-07-06) |
 
 ### Request-Header
 
