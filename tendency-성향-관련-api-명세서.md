@@ -30,8 +30,8 @@
 | :-----: | :-----: | :-----: |
 | `data` | `Array` | 모든 질문 & 답변 & 가중치 |
 | `title` | `String` | 질문 |
-| `answer` | `String` | 답변 |
-| `weight`| `Number` | 가중치 |
+| `answer` | `Array` | 답변 |
+| `weight`| `Array` | 8개의 성향 별 가중치 |
 
 #### 성공
 
@@ -608,8 +608,8 @@
 | :-----: | :-----: | :-----: |
 | `data` | `Array` | 질문 & 답변 & 답변 별 카운팅 |
 | `title` | `String` | 질문 |
-| `answer` | `String` | 답변 |
-| `conut`| `Number` | 카운팅 |
+| `answer` | `Array` | 답변 |
+| `conut`| `Array` | 4개의 답변 카운팅 |
 
 #### 성공
 
@@ -790,6 +790,167 @@
             }
         }
     ]
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+</div>
+</details>
+
+#### [GET] /tendency/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Response-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `myResult` | `Object` | 나의 성향 |
+| `otherResult` | `Array` | 멤버들 성향 |
+| `tag` | `Array` | 성향 태그 3개 |
+| `_id` | `ObjectId` | 성향 _id |
+| `member` | `Object` | 나의 _id |
+| `_id` | `ObjectId` | 해당 유저의 _id |
+| `name` | `String` | 해당 유저의 이름 |
+| `profileImage` | `String` | 해당 유저의 프로필 이미지 |
+| `title` | `String` | 성향 결과 타이틀 |
+| `iOSResultImage`| `String` | iOS 성향 결과 이미지 |
+| `aOSResultImage`| `String` | android 성향 결과 이미지 |
+| `thumbnail`| `String` | 썸네일 |
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "성향테스트 전체 결과 조회 성공",
+    "data": {
+        "myResult": {
+            "tag": [
+                "#카르페디엠",
+                "#힐링이좋아",
+                "#현지인바이브"
+            ],
+            "_id": "60ec0723887619abd4261fe7",
+            "member": {
+                "_id": "60e350f58409e94d5ac2bf7c",
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            },
+            "title": "여유만땅 베짱이",
+            "iOSResultImage": "~~~",
+            "aOSResultImage": "~~~",
+            "thumbnail": "~~~"
+        },
+        "othersResult": [{
+            "tag": [
+                "#카르페디엠",
+                "#힐링이좋아",
+                "#현지인바이브"
+            ],
+            "_id": "60ec0723887619abd4261fe7",
+            "member": {
+                "_id": "60e438e4829a87157dcf1204",
+                "name": "정설희",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            },
+            "title": "여유만땅 베짱이",
+            "iOSResultImage": "~~~",
+            "aOSResultImage": "~~~",
+            "thumbnail": "~~~"
+        }]
+    }
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+</div>
+</details>
+
+#### [POST] /tendency/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Request-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `score` | `Array` | 8개의 성향 점수 |
+| `choice` | `Array` | 유저가 선택한 답변 번호 |
+``` json
+{
+	score: [10, 20, 30, 40, 50, 60, 70, 80],
+	choice: [1, 2, 1, 4, 2, 3, 1, 2, 3, 4], // user가 선택한 답변 번호
+}
+```
+
+### Response-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `data` | `Object` | 나의 성향 |
+| `member` | `String` | 유저 이름 |
+| `title` | `String` | 성향 결과 타이틀 |
+| `tag` | `Array` | 성향 태그 3개 |
+| `iOSResultImage`| `String` | iOS 성향 결과 이미지 |
+| `aOSResultImage`| `String` | android 성향 결과 이미지 |
+| `thumbnail`| `String` | 썸네일 |
+
+#### 성공
+
+``` json
+{
+
+    "status": 200,
+    "success": true,
+    "message": "성향테스트 결과 저장 성공",
+    "data": {
+        "member": "채정아",
+        "title": "여유만땅 베짱이",
+        "tag": [
+            "#카르페디엠",
+            "#힐링이좋아",
+            "#현지인바이브"
+        ],
+        "iOSResultImage": "~~~",
+        "aOSResultImage": "~~~",
+        "thumbnail": "~~~"
+    }
 }
 ```
 
