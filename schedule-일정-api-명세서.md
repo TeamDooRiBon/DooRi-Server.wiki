@@ -52,7 +52,7 @@
 | `memo` | `String` | 메모 |
 
 #### 성공
-
+> 추가 후 해당 날짜 일정 반환
 ``` json
 {
     "status": 200,
@@ -377,32 +377,42 @@
 
 
 #### 성공
-
+> 해당 날짜 스케줄 없을 시 빈 배열 반환
 ``` json
 {
     "status": 200,
     "success": true,
     "message": "일정 조회 성공",
-    "data": [
-        {
-            "_id": "60e5ea30cbc5d4346a1f7919",
-            "startTime": "2021-7-6-1:0",
-            "title": "속초로 이동",
-            "memo": "강릉에서 속초로 이동하기"
-        },
-        {
-            "_id": "60e5fe32f485363736b52b5b",
-            "startTime": "2021-7-6-2:54",
-            "title": "국밥 먹기",
-            "memo": ""
-        },
-        {
-            "_id": "60e6a4fec87f3d3bd2060b3b",
-            "startTime": "2021-7-6-3:54",
-            "title": "카페",
-            "memo": "일기장 챙기기"
-        }
-    ]
+    "data": {
+        "day": 3,
+        "date": "2021-07-06",
+        "schedules": []
+    }
+}
+```
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "일정 조회 성공",
+    "data": {
+        "day": 3,
+        "date": "2021-07-05",
+        "schedules": [
+            {
+                "_id": "60ec185d60580715ea12bba2",
+                "startTime": "2021-7-5-12:30",
+                "title": "밥 먹기",
+                "memo": "카메라 챙기기"
+            },
+            {
+                "_id": "60ec187560580715ea12bba9",
+                "startTime": "2021-7-5-14:30",
+                "title": "카페 가기",
+                "memo": ""
+            }
+        ]
+    }
 }
 ```
 
