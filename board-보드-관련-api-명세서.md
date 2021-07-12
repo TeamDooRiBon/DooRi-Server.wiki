@@ -117,7 +117,15 @@
 | `content`| `String` | 보드 내용 |
 
 #### 성공
-
+> 보드 내용 없을 시 빈 배열 반환
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "그룹별 보드 조회 성공",
+    "data": []
+}
+```
 ``` json
 {
     "status": 200,
