@@ -66,26 +66,32 @@
     "message": "보드 추가 성공",
     "data": [
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec596de1f8894f68faa8be",
             "name": "채정아",
             "content": "주현이는 목표를 수ㅎ정해"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
-            "content": "목표 셋"
-        },
-        {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec5e07f9d0cc35cccba81d",
             "name": "채정아",
             "content": "서버는 최고야"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec8ab5778b1622bc331189",
             "name": "채정아",
-            "content": "정아기 설아기 변아기 사랑해"
+            "content": "회고 제대로 해오기"
+        },
+        {
+            "_id": "60ec8ac0778b1622bc33118f",
+            "name": "채정아",
+            "content": "바다 사진 찍기"
+        },
+        {
+            "_id": "60ec8c92317c7b2480ee1e7f",
+            "name": "채정아",
+            "content": "삼겹살 먹기"
         }
     ]
+}
 }
 ```
 
@@ -155,26 +161,32 @@
     "message": "그룹별 보드 조회 성공",
     "data": [
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec596de1f8894f68faa8be",
             "name": "채정아",
             "content": "주현이는 목표를 수ㅎ정해"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
-            "content": "목표 셋"
-        },
-        {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec5e07f9d0cc35cccba81d",
             "name": "채정아",
             "content": "서버는 최고야"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec8ab5778b1622bc331189",
             "name": "채정아",
-            "content": "정아기 설아기 변아기 사랑해"
+            "content": "회고 제대로 해오기"
+        },
+        {
+            "_id": "60ec8ac0778b1622bc33118f",
+            "name": "채정아",
+            "content": "바다 사진 찍기"
+        },
+        {
+            "_id": "60ec8c92317c7b2480ee1e7f",
+            "name": "채정아",
+            "content": "삼겹살 먹기"
         }
     ]
+}
 }
 ```
 
@@ -227,7 +239,7 @@
 | `content` | `String` | 보드 내용 |
 ``` json
 {
-    "content": "지금은 새벽 열두시 반 나는 보드 수정 중"
+    "content": "수정된 목표"
 }
 ```
 
@@ -249,28 +261,32 @@
     "message": "보드 수정 성공",
     "data": [
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec596de1f8894f68faa8be",
             "name": "채정아",
-            "content": "주현이는 목표를 수ㅎ정해"
+            "content": "수정된 목표"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
-            "content": "지금은 새벽 열두시 반 나는 보드 수정 중"
-        },
-        {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec5e07f9d0cc35cccba81d",
             "name": "채정아",
             "content": "서버는 최고야"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec8ab5778b1622bc331189",
             "name": "채정아",
-            "content": "정아기 설아기 변아기 사랑해"
+            "content": "회고 제대로 해오기"
+        },
+        {
+            "_id": "60ec8ac0778b1622bc33118f",
+            "name": "채정아",
+            "content": "바다 사진 찍기"
+        },
+        {
+            "_id": "60ec8c92317c7b2480ee1e7f",
+            "name": "채정아",
+            "content": "삼겹살 먹기"
         }
     ]
-}
-```
+}```
 
 #### 실패 - 500 서버 내부 에러
 
@@ -364,19 +380,24 @@
     "message": "보드 삭제 완료",
     "data": [
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
-            "content": "주현이는 목표를 수ㅎ정해"
-        },
-        {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec5e07f9d0cc35cccba81d",
             "name": "채정아",
             "content": "서버는 최고야"
         },
         {
-            "_id": "60ec1a2e60580715ea12bbb3",
+            "_id": "60ec8ab5778b1622bc331189",
             "name": "채정아",
-            "content": "정아기 설아기 변아기 사랑해"
+            "content": "회고 제대로 해오기"
+        },
+        {
+            "_id": "60ec8ac0778b1622bc33118f",
+            "name": "채정아",
+            "content": "바다 사진 찍기"
+        },
+        {
+            "_id": "60ec8c92317c7b2480ee1e7f",
+            "name": "채정아",
+            "content": "삼겹살 먹기"
         }
     ]
 }
