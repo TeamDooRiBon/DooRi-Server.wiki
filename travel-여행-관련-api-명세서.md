@@ -50,10 +50,10 @@
             "group": [
                 {
                     "_id": "60e44898dec4931ad5864079",
-                    "startDate": "2021-07-04T07:40:17.483Z",
-                    "endDate": "2021-07-08T07:40:17.483Z",
+                    "startDate": "2021-7-4-7:40",
+                    "endDate": "2021-7-8-7:40",
                     "travelName": "한상진 김태현 신혼 여행",
-                    "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
+                    "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/4.png",
                     "destination": "제주도",
                     "members": [
                         "채정아", "김다운", "이민재"
@@ -66,10 +66,10 @@
             "group": [
                 {
                     "_id": "60e44920dec4931ad5864086",
-                    "startDate": "2021-07-20T07:40:17.483Z",
-                    "endDate": "2021-07-24T07:40:17.483Z",
+                    "startDate": "2021-7-4-17:40",
+                    "endDate": "2021-7-8-20:6",
                     "travelName": "두리번 앱잼 끝 여행",
-                    "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
+                    "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/4.png",
                     "destination": "미국",
                     "members": [
                         "채정아", "변주현", "김민영", "정설희", "박유진"
@@ -77,10 +77,10 @@
                 },
                 {
                     "_id": "60e449a7dec4931ad5864094",
-                    "startDate": "2021-08-20T07:40:17.483Z",
-                    "endDate": "2021-09-24T17:40:17.483Z",
+                    "startDate": "2021-7-4-3:3",
+                    "endDate": "2021-12-18-10:12",
                     "travelName": "제주도 한달 살기 여행",
-                    "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
+                    "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/4.png",
                     "destination": "미국",
                     "members": [
                         "채정아"
@@ -93,10 +93,10 @@
             "group": [
                 {
                     "_id": "60e43ae20dec2a15c9b4192f",
-                    "startDate": "2021-04-10T07:40:17.483Z",
-                    "endDate": "2021-04-14T07:40:17.483Z",
+                    "startDate": "2021-7-4-7:40",
+                    "endDate": "2021-7-8-7:40",
                     "travelName": "두리번 강릉 여행",
-                    "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
+                    "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/4.png",
                     "destination": "강릉",
                     "members": [
                         "정설희", "채정아"
