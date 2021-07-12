@@ -1,6 +1,6 @@
 ### 📌 Base URI :
 
-#### /travel
+#### /user
 
 | method | route | info | 사용뷰 | 
 | :----: | :----: | :----: | :----: |
