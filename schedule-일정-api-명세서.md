@@ -155,17 +155,17 @@
     "success": true,
     "message": "일정 조회 성공",
     "data": {
-        "_id": "60ea953a29a2043dfc912d1f",
+        "_id": "60ec81871c4f661e8147bcee",
         "writer": {
             "name": "채정아",
             "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
         },
-        "createdAt": "2021-7-11-6:52",
-        "tilte": "김포공항 앞에서 모이기",
-        "startTime": "2021-7-5-10:00",
-        "endTime": "2021-7-5-12:00",
-        "location": "서울특별시 강서구",
-        "memo": "2304 버스 정류장 찾아보기"
+        "createdAt": "2021-7-13-2:53",
+        "tilte": "강릉 바다 가기",
+        "startTime": "2021-7-5-14:30",
+        "endTime": "2021-7-6-15:20",
+        "location": "안목 해변",
+        "memo": "카메라 챙기기"
     }
 }
 ```
