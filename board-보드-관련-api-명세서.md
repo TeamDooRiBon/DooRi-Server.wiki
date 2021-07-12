@@ -32,6 +32,11 @@
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
 | `content` | `String` | 보드 내용 |
+``` json
+{
+    "content": "이거 보드 내용"
+}
+```
 
 ### Response-Body
 
