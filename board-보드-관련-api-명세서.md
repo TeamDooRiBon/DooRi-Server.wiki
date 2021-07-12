@@ -15,11 +15,19 @@
 | role | 역할 분담 |
 | check | 체크리스트 |
 
-#### [POST] /board/:groupd/:tag
+#### [POST] /board/:groupId/:tag
 
 <details>
 <summary>명세서 보기</summary>
 <div markdown="1">       
+
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `tag` | 보드 태그 |
+
 
 ### Request-Header
 
@@ -100,6 +108,13 @@
 <details>
 <summary>명세서 보기</summary>
 <div markdown="1">       
+
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `tag` | 보드 태그 |
 
 ### Request-Header
 
