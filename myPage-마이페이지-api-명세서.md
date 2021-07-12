@@ -36,11 +36,11 @@
 	"success": true,
 	"message": "마이페이지 조회 성공",
 	"data": {
-			"name": "박유진",
-			"email": "020799@gmail.com",
-			"image": "~~",
-			"travelCount": 4,
-			"tendencyCount": 4
+	        "name": "박유진",
+		"email": "020799@gmail.com",
+		"image": "~~",
+		"travelCount": 4,
+		"tendencyCount": 4
 	}
 }
 ```
