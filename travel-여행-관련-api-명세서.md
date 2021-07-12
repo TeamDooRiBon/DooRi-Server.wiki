@@ -372,6 +372,8 @@
     "message": "필요한 값이 없습니다."
 }
 ```
+</div>
+</details>
 
 #### [POST] /travel/:groupId
 
