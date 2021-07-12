@@ -23,7 +23,7 @@
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
-| `data` | `String` | 16개의 이미지 배열 |
+| `data` | `Object` | 16개의 이미지 객체 모음 |
 
 #### 성공
 
