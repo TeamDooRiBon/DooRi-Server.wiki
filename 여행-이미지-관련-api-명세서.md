@@ -23,7 +23,7 @@
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
-| `data` | `String` | 15개의 이미지 배열 |
+| `data` | `String` | 16개의 이미지 배열 |
 
 #### 성공
 
@@ -33,21 +33,22 @@
     "success": true,
     "message": "전체 이미지 조회 성공",
     "data": {
-        "0": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"1": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"2": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "3": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "4": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"5": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"6": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "7": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "8": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"9": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"10": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "11": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "12": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"13": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-	"14": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png"
+         0: "https://dooribon.s3.ap-northeast-2.amazonaws.com/1.png",
+         1: "https://dooribon.s3.ap-northeast-2.amazonaws.com/2.png",
+         2: "https://dooribon.s3.ap-northeast-2.amazonaws.com/3.png",
+         3: "https://dooribon.s3.ap-northeast-2.amazonaws.com/4.png",
+         4: "https://dooribon.s3.ap-northeast-2.amazonaws.com/5.png",
+         5: "https://dooribon.s3.ap-northeast-2.amazonaws.com/6.png",
+         6: "https://dooribon.s3.ap-northeast-2.amazonaws.com/7.png",
+         7: "https://dooribon.s3.ap-northeast-2.amazonaws.com/8.png",
+         8: "https://dooribon.s3.ap-northeast-2.amazonaws.com/9.png",
+         9: "https://dooribon.s3.ap-northeast-2.amazonaws.com/10.png",
+         10: "https://dooribon.s3.ap-northeast-2.amazonaws.com/11.png",
+         11: "https://dooribon.s3.ap-northeast-2.amazonaws.com/12.png",
+         12: "https://dooribon.s3.ap-northeast-2.amazonaws.com/13.png",
+         13: "https://dooribon.s3.ap-northeast-2.amazonaws.com/14.png",
+         14: "https://dooribon.s3.ap-northeast-2.amazonaws.com/15.png",
+         15: "https://dooribon.s3.ap-northeast-2.amazonaws.com/16.png"
     }
 }
 ```
