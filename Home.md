@@ -18,12 +18,20 @@
 |`Content-Type` | String | `application/json` |
 
 ### 📌 공통 JWT error Response-Body
-요청 시 User JWT token 만료
+> 요청 시 User JWT token 만료
 ``` json
 {
     "status": 401,
     "success": false,
     "message": "Token is not valid"
+}
+```
+> x-auth-token 없이 요청 시
+``` json
+{
+    "status": 401,
+    "success": false,
+    "message": "No token, authorization denied"
 }
 ```
 
