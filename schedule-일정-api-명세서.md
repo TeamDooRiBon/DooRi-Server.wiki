@@ -59,7 +59,7 @@
 | `memo` | `String` | 메모 |
 
 #### 성공
-> 추가 후 해당 날짜 일정 반환
+> 추가 후 해당 날짜 일정 시간 순으로 반환
 ``` json
 {
     "status": 200,
@@ -410,6 +410,7 @@
 | `data` | `Array` | 삭제된 일정 일자의 모든 일정 정보들 |
 | `_id` | `ObjectId` | 일정 id |
 | `startTime`| `String` | 일정 시작 시각 |
+| `formatTime` | `String` | 날짜-시간 형식 포맷 변환 |
 | `title` | `String` | 일정 제목 |
 | `memo` | `String` | 메모 |
 
@@ -422,32 +423,29 @@
     "success": true,
     "message": "일정 조회 성공",
     "data": {
-        "day": 3,
-        "date": "2021-07-06",
-        "schedules": []
-    }
-}
-```
-``` json
-{
-    "status": 200,
-    "success": true,
-    "message": "일정 조회 성공",
-    "data": {
-        "day": 3,
+        "day": 1,
         "date": "2021-07-05",
         "schedules": [
             {
-                "_id": "60ec185d60580715ea12bba2",
-                "startTime": "2021-7-5-12:30",
-                "title": "밥 먹기",
+                "_id": "60ec81691c4f661e8147bce7",
+                "startTime": "2021-07-05T12:30:00.000Z",
+                "formatTime": "2021-7-5-12:30",
+                "title": "점심 먹기",
+                "memo": ""
+            },
+            {
+                "_id": "60ec81871c4f661e8147bcee",
+                "startTime": "2021-07-05T14:30:00.000Z",
+                "formatTime": "2021-7-5-14:30",
+                "title": "강릉 바다 가기",
                 "memo": "카메라 챙기기"
             },
             {
-                "_id": "60ec187560580715ea12bba9",
-                "startTime": "2021-7-5-14:30",
-                "title": "카페 가기",
-                "memo": ""
+                "_id": "60ec81c61c4f661e8147bcfa",
+                "startTime": "2021-07-05T16:30:00.000Z",
+                "formatTime": "2021-7-6-16:30",
+                "title": "쉬기",
+                "memo": "사진 찍자"
             }
         ]
     }
