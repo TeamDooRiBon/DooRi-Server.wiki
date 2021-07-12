@@ -107,6 +107,11 @@
 <details>
 <summary>명세서 보기</summary>
 <div markdown="1">       
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `scheduleId` | 일정 개별 id |
 
 ### Request-Header
 
