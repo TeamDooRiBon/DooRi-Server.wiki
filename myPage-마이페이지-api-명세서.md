@@ -25,7 +25,7 @@
 | `name` | `String` | 유저 이름 |
 | `email`| `String` | 유저 이메일 |
 | `image` | `String` | 유저 프로필 이미지 |
-| `travelCount` | `Number` | 참여 여행 갯수 |
+| `travelCount` | `Number` | 참여 여행 개수 |
 | `tendencyCount` | `Number` | 성향 개수 (참여 여행 수와 동일) |
 
 #### 성공
