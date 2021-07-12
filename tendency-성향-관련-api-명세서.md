@@ -1,5 +1,3 @@
-# 안드 아요 url 다르게 갈겨준대요 재촉 금지 정디 살려
-
 ### 📌 Base URI : http://13.209.82.176:5000/
 
 #### /tendency
@@ -18,10 +16,7 @@
 <div markdown="1">       
 
 ### Request-Header
-
-| Name | Type | Description | 
-| :-----: | :-----: | :-----: |
-| `x-auth-token` | `String` | user jwt token |
+> jwt 토큰 없이 조회 가능
 
 
 ### Response-Body
