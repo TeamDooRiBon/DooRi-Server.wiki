@@ -831,7 +831,34 @@
 | `thumbnail`| `String` | 썸네일 |
 
 #### 성공
-
+> 성향 결과가 없다면 빈 배열을 반환합니다.
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "성향테스트 전체 결과 조회 성공",
+    "data": {
+        "myResult": {
+            "tag": [
+                "#카르페디엠",
+                "#힐링이좋아",
+                "#현지인바이브"
+            ],
+            "_id": "60ec1de060580715ea12bbd7",
+            "member": {
+                "_id": "60e350f58409e94d5ac2bf7c",
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            },
+            "title": "여유만땅 베짱이",
+            "iOSResultImage": "~~~",
+            "aOSResultImage": "~~~",
+            "thumbnail": "~~~"
+        },
+        "othersResult": []
+    }
+}
+```
 ``` json
 {
     "status": 200,
