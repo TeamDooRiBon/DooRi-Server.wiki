@@ -1,5 +1,5 @@
 ## 두리번 서버 API 명세서
-### 📌 Base URI : 
+### 📌 Base URI : http://13.209.82.176:5000/
 
 | Route | 설명 | 링크 |
 | :-----: | :-----: | :-----: |
@@ -48,6 +48,7 @@
 | schedules | ObjectId | 스케줄 DB 참조 |  |
 | boards | ObjectId | 보드 DB 참조 | |
 | wishes | ObjectId | 위시 DB 참조 | |
+| tendencies | ObjectId | 성향 DB 참조 | |
 | inviteCode | String | 여행 그룹 참여 코드 | true |
 | host | ObjectId | 여행 생성 멤버 id | |
 | travelName | String | 여행 이름 | true |
