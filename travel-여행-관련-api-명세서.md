@@ -1,4 +1,4 @@
-### 📌 Base URI :
+### 📌 Base URI : http://13.209.82.176:5000/
 
 #### /travel
 
