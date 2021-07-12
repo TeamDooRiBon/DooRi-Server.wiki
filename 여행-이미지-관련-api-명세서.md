@@ -65,3 +65,57 @@
 
 </div>
 </details>
+
+#### [GET] /image/:groupId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `data` | `String` | 이미지 url |
+
+#### 성공
+
+``` json
+{
+	"status": 200,
+	"success": true,
+	"message": "여행 이미지 조회 성공",
+	"data": {
+		"image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/1.png"
+	}
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 404 없는 그룹
+
+``` json
+{
+       "status": 404,
+       "success": false,
+       "message": "잘못된 그룹 id 입니다"
+}
+```
+
+</div>
+</details>
