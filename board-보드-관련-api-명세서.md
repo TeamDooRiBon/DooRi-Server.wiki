@@ -6,6 +6,8 @@
 | :----: | :----: | :----: | :----: |
 | POST | /board/:groupId/:tag | 여행 보드 추가 | 여행 보드 추가 뷰 |
 | GET | /board/:groupId/:tag | 여행 보드 조회 | 태그별 여행 보드 조회 뷰 |
+| PATCH | /board/:groupId/:tag/:boardId | 여행 보드 수정 | 여행 보드 수정 뷰, 태그별 여행 보드 조회 뷰 |
+| DELETE | /board/:groupId/:tag/:boardId | 여행 보드 삭제 | 태그별 여행 보드 조회 뷰 |
 
 #### tag
 | tag | 태그 | 
@@ -161,6 +163,85 @@
             "_id": "60e6b5c5e7278461c846ab58",
             "name": "채정아",
             "content": "알아줄거 다 알아"
+        }
+    ]
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 400 Bad Request
+``` json
+{
+	"status": 404,
+	"success": false,
+	"message": "필요한 값이 없습니다"
+}
+```
+</div>
+</details>
+
+#### [PATCH] /board/:groupId/:tag/:boardId
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+| `tag` | 보드 태그 |
+| `boardId` | 수정할 여행 보드 고유 id |
+
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Request-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `content` | `String` | 보드 내용 |
+``` json
+{
+    "content": "정아의 수정된 보드"
+}
+```
+
+### Response-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `data` | `Array` | 해당 태그의 모든 보드들 |
+| `_id` | `ObjectId` | 일정 id |
+| `name` | `String` | 작성자 이름 |
+| `content`| `String` | 보드 내용 |
+
+#### 성공
+> 추가 된 해당 태그 전체 보드 반환
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "보드 수정 성공",
+    "data": [
+        {
+            "_id": "60ec1a2e60580715ea12bbb3",
+            "name": "채정아",
+            "content": "정아의 수정된 보드"
         }
     ]
 }
