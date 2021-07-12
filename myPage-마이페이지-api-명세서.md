@@ -1,0 +1,67 @@
+### 📌 Base URI :
+
+#### /travel
+
+| method | route | info | 사용뷰 | 
+| :----: | :----: | :----: | :----: |
+| GET | /user/myPage | 마이페이지 조회 | 마이페이지 뷰 |
+
+#### [GET] /user/myPage
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Respone-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `name` | `String` | 유저 이름 |
+| `email`| `String` | 유저 이메일 |
+| `image` | `String` | 유저 프로필 이미지 |
+| `travelCount` | `Number` | 참여 여행 갯수 |
+| `tendencyCount` | `Number` | 성향 개수 (참여 여행 수와 동일) |
+
+#### 성공
+
+``` json
+{
+	"status": 200,
+	"success": true,
+	"message": "마이페이지 조회 성공",
+	"data": {
+			"name": "박유진",
+			"email": "020799@gmail.com",
+			"image": "~~",
+			"travelCount": 4,
+			"tendencyCount": 4
+	}
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+#### 실패 - 404 유저 정보 없음
+``` json
+{
+	"status": 404,
+	"success": false,
+	"message": "Not Found"
+}
+```
+</div>
+</details>
