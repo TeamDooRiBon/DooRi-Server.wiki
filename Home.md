@@ -8,7 +8,7 @@
 | /schedule | 여행 일정 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/schedule-%EC%9D%BC%EC%A0%95-api-%EB%AA%85%EC%84%B8%EC%84%9C)|
 | /board | 여행 보드 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/board-%EB%B3%B4%EB%93%9C-%EA%B4%80%EB%A0%A8-api-%EB%AA%85%EC%84%B8%EC%84%9C)|
 | /wish | 여행 위시 리스트 관련 api | |
-| /tendency | 여행 성향 테스트 관련 api | |
+| /tendency | 여행 성향 테스트 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/tendency-%EC%84%B1%ED%96%A5-%EA%B4%80%EB%A0%A8-api-%EB%AA%85%EC%84%B8%EC%84%9C) |
 | /image | 여행 이미지 관련 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/%EC%97%AC%ED%96%89-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B4%80%EB%A0%A8-api-%EB%AA%85%EC%84%B8%EC%84%9C) |
 | /user/myPage | 유저 개인 마이 페이지 api | [명세서 보기](https://github.com/TeamDooRiBon/DooRi-Server/wiki/myPage-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-api-%EB%AA%85%EC%84%B8%EC%84%9C) |
 
