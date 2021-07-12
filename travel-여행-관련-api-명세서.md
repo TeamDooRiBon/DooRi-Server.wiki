@@ -38,7 +38,28 @@
 | `members` | `Array` | 참여 멤버 이름 |
 
 #### 성공
-
+> 여행 없을 시 빈 배열 반환
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "여행 조회 성공",
+    "data": [
+        {
+            "when": "nowTravels",
+            "group": []
+        },
+        {
+            "when": "comeTravels",
+            "group": []
+        },
+        {
+            "when": "endTravels",
+            "group": []
+        }
+    ]
+}
+```
 ``` json
 {
     "status": 200,
