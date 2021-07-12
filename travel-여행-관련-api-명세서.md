@@ -6,8 +6,8 @@
 | :----: | :----: | :----: | :----: |
 | GET | /travel | 유저 기간 별 여행 조회 | 메인 뷰 |
 | POST | /travel | 유저 여행 생성 | 여행 생성 뷰 |
-| GET | /travel/group/:inviteCode | 여행 참여, 여행 정보 조회 | 참여하는 여행 정보가 맞나요? 뷰 |
-| GET | /travel/:groupId | 여행 정보 조회 | 
+| GET | /travel/group/:inviteCode | 여행 참여, 여행 정보 조회 | 참여하는 여행 정보가 맞나요? 뷰, 각종 여행 정보 조회시 사용 |
+| GET | /travel/:groupId | 여행 정보 조회 | 여행 정보 조회 시 사용 |
 | POST | /travel/:groupId | 여행 참여, 여행에 멤버 추가 | 참여코드 입력 후 홈으로 이동 시 |
 | PATCH | /travel/:groupId | 여행 편집 | 여행 편집 뷰 |
 
@@ -229,18 +229,18 @@
 
 ``` json
 {
-		"status" : 200,
-		"success" : true,
-		"message" : "참여 코드로 여행 찾기 성공",
-		"data": {
-			"groupId" : "w3lsdl",
-			"travelName": "두리번 강릉 여행",
-			"host": "김민영",
-			"destination": "강릉",
-			"startDate": "~~",
-			"endDate": "~~",
-			"image": "https://www.google.com/search?q=%EB%B0%94%EB%8B%A4&safe=active&sxsrf"	
-		}
+    "status": 200,
+    "success": true,
+    "message": "참여 코드로 여행 찾기 성공",
+    "data": {
+        "groupId": "60ebfdfabc1ffc1325a15f22",
+        "travelName": "배고픈 여행",
+        "host": "채정아",
+        "destination": "우리 집",
+        "startDate": "2021-8-21-0:0",
+        "endDate": "2021-8-24-0:0",
+        "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/1.png"
+    }
 }
 ```
 
@@ -385,20 +385,26 @@
                 "_id": "60e350f58409e94d5ac2bf7c",
                 "name": "채정아",
                 "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
+            },
+            {
+                "_id": "60e350f58409e94d5ac2bf7c",
+                "name": "채정아",
+                "profileImage": "http://k.kakaocdn.net/dn/oNADc/btq8mY7WWS2/kfNGuuvyiiOrXzjpK6ff90/img_640x640.jpg"
             }
         ],
-        "_id": "60e449a7dec4931ad5864094",
-        "schedules": "60e9d133c190457cdfc08a72",
-        "boards": "60e6b5c5e7278461c846ab58",
+        "_id": "60ebfd1cbc1ffc1325a15f1c",
+        "schedules": "60ec0114bc1ffc1325a15f35",
+        "boards": null,
         "wishes": null,
+        "tendencies": null,
         "host": "60e350f58409e94d5ac2bf7c",
-        "inviteCode": "HnS3uK",
-        "travelName": "방탈출 갈기는 여행",
-        "destination": "홍대",
-        "startDate": "2023-07-09T15:00:00.000Z",
-        "endDate": "2023-02-10T15:00:00.000Z",
-        "image": "https://carrotmarket.s3.ap-northeast-2.amazonaws.com/cake.png",
-        "__v": 0
+        "inviteCode": "C2Yf4Y",
+        "travelName": "물넘어 제주 속 두리번",
+        "destination": "제주도 서귀포시",
+        "startDate": "2021-07-29T00:00:00.000Z",
+        "endDate": "2021-08-02T00:00:00.000Z",
+        "image": "https://dooribon.s3.ap-northeast-2.amazonaws.com/1.png",
+        "__v": 2
     }
 }
 ```
