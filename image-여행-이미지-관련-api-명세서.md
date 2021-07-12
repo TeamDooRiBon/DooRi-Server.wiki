@@ -70,6 +70,12 @@
 <summary>명세서 보기</summary>
 <div markdown="1">       
 
+### Params 
+
+| Name | Description |
+| :---: | :---: |
+| `groupId` | 해당 여행 그룹 고유 id |
+
 ### Request-Header
 
 | Name | Type | Description | 
