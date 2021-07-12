@@ -15,9 +15,7 @@
 
 ### Request-Header
 
-| Name | Type | Description | 
-| :-----: | :-----: | :-----: |
-| `x-auth-token` | `String` | user jwt token |
+> jwt 토큰 없이 조회 가능
 
 ### Respone-Body
 
