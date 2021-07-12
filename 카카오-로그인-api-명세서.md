@@ -13,10 +13,7 @@
 <div markdown="1">       
 
 ### Request-Header
-
-| Name | Type | Description | 
-| :-----: | :-----: | :-----: |
-| `x-auth-token` | `String` | user jwt token |
+> Content-Type 만 
 
 ### Request-Body
 
