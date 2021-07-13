@@ -472,6 +472,15 @@
     "message": "필요한 값이 없습니다."
 }
 ```
+
+#### 실패 - 409 Conflic (이미 참여하고 있는 유저)
+```json
+{
+    "status": 409,
+    "success": false,
+    "message": "해당 그룹에 속한 사용자"
+}
+```
 </div>
 </details>
 
