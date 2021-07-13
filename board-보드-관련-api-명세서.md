@@ -307,6 +307,15 @@
 }
 ```
 
+#### 실패 - 403 Forbidden - 수정,삭제 권한 없음 (자신이 작성자가 아닐 때)
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "수정 권한 없음"
+}
+```
+
 #### 실패 - 404 Not Found - 해당 글 존재하지 않음.
 ``` json
 {
@@ -421,7 +430,14 @@
 	"message": "필요한 값이 없습니다"
 }
 ```
-
+#### 실패 - 403 Forbidden - 수정,삭제 권한 없음 (자신이 작성자가 아닐 때)
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "수정 권한 없음"
+}
+```
 #### 실패 - 404 Not Found - 해당 글 존재하지 않음.
 ``` json
 {
