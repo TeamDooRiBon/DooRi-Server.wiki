@@ -32,16 +32,16 @@
 
 ``` json
 {
-	"status": 200,
-	"success": true,
-	"message": "마이페이지 조회 성공",
-	"data": {
-	        "name": "박유진",
-		"email": "020799@gmail.com",
-		"image": "~~",
-		"travelCount": 4,
-		"tendencyCount": 4
-	}
+    "status": 200,
+    "success": true,
+    "message": "마이페이지 조회 성공",
+    "data": {
+        "name": "박유진 Yujin",
+        "email": "queenbb_@naver.com",
+        "image": "http://k.kakaocdn.net/dn/d8lqF8/btq3yxt0rvM/am8I4gWL1D25OkJgVH0uDk/img_640x640.jpg",
+        "tavelCount": 3,
+        "tendencyCount": 3
+    }
 }
 ```
 
