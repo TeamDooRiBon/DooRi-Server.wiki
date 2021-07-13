@@ -415,7 +415,7 @@
 
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
-| `data` | `Array` | 삭제된 일정 일자의 모든 일정 정보들 |
+| `data` | `Array` |  해당 date 스케줄 전체 객체 |
 | `_id` | `ObjectId` | 일정 id |
 | `startTime`| `String` | 일정 시작 시각 |
 | `formatTime` | `String` | 날짜-시간 형식 포맷 변환 |
