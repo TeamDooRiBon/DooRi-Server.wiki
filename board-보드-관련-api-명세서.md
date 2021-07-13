@@ -239,7 +239,7 @@
 | `content` | `String` | 보드 내용 |
 ``` json
 {
-    "content": "수정된 목표"
+    "content": "유진이 마니또는 누구일까요"
 }
 ```
 
@@ -326,12 +326,12 @@
         },
         {
             "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "서버는 최고야"
         },
         {
             "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "정아기 설아기 변아기 사랑해"
         }
     ]
@@ -386,7 +386,7 @@
         },
         {
             "_id": "60ec8ab5778b1622bc331189",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "회고 제대로 해오기"
         },
         {
@@ -396,7 +396,7 @@
         },
         {
             "_id": "60ec8c92317c7b2480ee1e7f",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "삼겹살 먹기"
         }
     ]
@@ -443,12 +443,12 @@
         },
         {
             "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "서버는 최고야"
         },
         {
             "_id": "60ec1a2e60580715ea12bbb3",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "정아기 설아기 변아기 사랑해"
         }
     ]
