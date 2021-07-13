@@ -77,7 +77,7 @@
         },
         {
             "_id": "60ec8ab5778b1622bc331189",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "회고 제대로 해오기"
         },
         {
@@ -87,7 +87,7 @@
         },
         {
             "_id": "60ec8c92317c7b2480ee1e7f",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "삼겹살 먹기"
         }
     ]
@@ -172,12 +172,12 @@
         },
         {
             "_id": "60ec8ab5778b1622bc331189",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "회고 제대로 해오기"
         },
         {
             "_id": "60ec8ac0778b1622bc33118f",
-            "name": "채정아",
+            "name": "박유진 Yujin",
             "content": "바다 사진 찍기"
         },
         {
@@ -261,32 +261,23 @@
     "message": "보드 수정 성공",
     "data": [
         {
-            "_id": "60ec596de1f8894f68faa8be",
-            "name": "채정아",
-            "content": "수정된 목표"
+            "_id": "60edd11ee4b2b564aba20cb3",
+            "name": "박유진 Yujin",
+            "content": "유진이 마니또는 누구일까요"
         },
         {
-            "_id": "60ec5e07f9d0cc35cccba81d",
+            "_id": "60edd130e4b2b564aba20cb9",
             "name": "채정아",
-            "content": "서버는 최고야"
+            "content": "정아 골1"
         },
         {
-            "_id": "60ec8ab5778b1622bc331189",
+            "_id": "60edd134e4b2b564aba20cbf",
             "name": "채정아",
-            "content": "회고 제대로 해오기"
-        },
-        {
-            "_id": "60ec8ac0778b1622bc33118f",
-            "name": "채정아",
-            "content": "바다 사진 찍기"
-        },
-        {
-            "_id": "60ec8c92317c7b2480ee1e7f",
-            "name": "채정아",
-            "content": "삼겹살 먹기"
+            "content": "정아 골2"
         }
     ]
-}```
+}
+```
 
 #### 실패 - 500 서버 내부 에러
 
