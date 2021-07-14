@@ -648,7 +648,8 @@
 | :-----: | :-----: | :-----: |
 | `data` | `Array` | 질문 & 답변 & 답변 별 카운팅 |
 | `title` | `String` | 질문 |
-| `answer` | `Array` | 답변 |
+| `content` | `Array` | 하나의 답변 & 명수 |
+| `answer` | `String` | 답변 |
 | `conut`| `Number` | 해당 답변 선택자 명수 |
 
 #### 성공
