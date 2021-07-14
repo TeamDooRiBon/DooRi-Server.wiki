@@ -25,7 +25,8 @@
 | :-----: | :-----: | :-----: |
 | `data` | `Array` | 모든 질문 & 답변 & 가중치 |
 | `title` | `String` | 질문 |
-| `answer` | `Array` | 답변 |
+| `content` | `Array` | 하나의 답변 & 가중치 |
+| `answer` | `String` | 답변 |
 | `weight`| `Array` | 8개의 성향 별 가중치 |
 
 #### 성공
