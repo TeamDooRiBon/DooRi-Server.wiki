@@ -8,6 +8,7 @@
 | GET | /tendency/question/:groupId | 성향테스트 카운팅 조회 | 성향 차이 조회 뷰 |
 | GET | /tendency/:groupId | 그룹 성향테스트 결과 전체 조회 | 성향 조회 뷰 |
 | POST | /tendency/:groupId | 성향테스트 결과 저장 | 성향테스트 뷰 |
+| GET | /tendency/result/main| 성향테스트 결과 조회 | 메인 성향테스트 뷰 |
 
 #### [GET] /tendency/question
 
@@ -1070,6 +1071,77 @@
         "iOSResultImage": "~~~",
         "aOSResultImage": "~~~",
         "thumbnail": "~~~"
+    }
+}
+```
+
+#### 실패 - 500 서버 내부 에러
+
+``` json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+```
+
+</div>
+</details>
+
+#### [GET] /tendency/result/main
+
+<details>
+<summary>명세서 보기</summary>
+<div markdown="1">       
+
+### Request-Header
+
+| Name | Type | Description | 
+| :-----: | :-----: | :-----: |
+| `x-auth-token` | `String` | user jwt token |
+
+### Request-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `score` | `Array` | 8개의 성향 점수 |
+
+``` json
+{
+	"score": [10, 20, 30, 40, 50, 60, 70, 80]
+}
+```
+
+### Response-Body
+
+| Name | Type | Description |
+| :-----: | :-----: | :-----: |
+| `data` | `Object` | 나의 성향 |
+| `member` | `String` | 유저 이름 |
+| `title` | `String` | 성향 결과 타이틀 |
+| `tag` | `Array` | 성향 태그 3개 |
+| `iOSResultImage`| `String` | iOS 성향 결과 이미지 |
+| `aOSResultImage`| `String` | android 성향 결과 이미지 |
+| `thumbnail`| `String` | 썸네일 |
+
+#### 성공
+
+``` json
+{
+    "status": 200,
+    "success": true,
+    "message": "메인 뷰 성향테스트 결과 조회 성공",
+    "data": {
+        "member": "채정아",
+        "title": "여유만땅 베짱이",
+        "tag": [
+            "#카르페디엠",
+            "#힐링이좋아",
+            "#현지인바이브"
+        ],
+        "iOSResultImage": "https://dooribon.s3.ap-northeast-2.amazonaws.com/result/iOS/%EC%97%AC%EC%9C%A0%EB%A7%8C%EB%95%85%EB%B2%A0%EC%A7%B1%EC%9D%B4-%ED%86%B5%EC%9D%B4%EB%AF%B8%EC%A7%80.png",
+        "aOSResultImage": "https://dooribon.s3.ap-northeast-2.amazonaws.com/result/android/%E1%84%8B%E1%85%A7%E1%84%8B%E1%85%B2%E1%84%86%E1%85%A1%E1%86%AB%E1%84%84%E1%85%A1%E1%86%BC+%E1%84%87%E1%85%A6%E1%84%8D%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B5.png",
+        "thumbnail": "https://dooribon.s3.ap-northeast-2.amazonaws.com/resultCard/img_card_yeoyoomanddang.png"
     }
 }
 ```
