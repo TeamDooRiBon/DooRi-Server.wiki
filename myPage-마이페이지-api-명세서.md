@@ -60,7 +60,7 @@
 {
 	"status": 404,
 	"success": false,
-	"message": "Not Found"
+	"message": "잘못된 유저 id입니다."
 }
 ```
 </div>
