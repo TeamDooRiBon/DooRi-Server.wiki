@@ -104,9 +104,19 @@
 #### 실패 - 400 Bad Request
 ``` json
 {
-	"status": 404,
+	"status": 400,
 	"success": false,
 	"message": "필요한 값이 없습니다"
+}
+```
+
+
+#### 실패 - 404 Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "잘못된 그룹 id입니다."
 }
 ```
 </div>
@@ -183,9 +193,19 @@
 #### 실패 - 400 Bad Request
 ``` json
 {
-	"status": 404,
+	"status": 400,
 	"success": false,
 	"message": "필요한 값이 없습니다"
+}
+```
+
+
+#### 실패 - 404 Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "잘못된 그룹 id입니다."
 }
 ```
 </div>
@@ -289,9 +309,19 @@
 #### 실패 - 400 Bad Request
 ``` json
 {
-	"status": 404,
+	"status": 400,
 	"success": false,
 	"message": "필요한 값이 없습니다"
+}
+```
+
+
+#### 실패 - 404 Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "잘못된 그룹 id입니다."
 }
 ```
 </div>
@@ -375,9 +405,9 @@
 
 ``` json
 {
-    "status": 500,
+    "status": 404,
     "success": false,
-    "message": "not found"
+    "message": "잘못된 그룹 id입니다."
 }
 ```
 
@@ -473,9 +503,19 @@
 #### 실패 - 400 Bad Request
 ``` json
 {
-	"status": 404,
+	"status": 400,
 	"success": false,
 	"message": "필요한 값이 없습니다"
+}
+```
+
+
+#### 실패 - 404 Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "잘못된 그룹 id입니다."
 }
 ```
 </div>
