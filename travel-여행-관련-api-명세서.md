@@ -147,6 +147,16 @@
 	"message": "유효하지 않은 사용자"
 }
 ```
+
+
+#### 실패 - 404 Not Found
+``` json
+{
+    "status": 404,
+    "success": false,
+    "message": "잘못된 그룹 id입니다."
+}
+```
 </div>
 </details>
 
@@ -286,7 +296,7 @@
 {
     "status": 404,
     "success": false,
-    "message": "Not Found"
+    "message": "잘못된 참여코드입니다."
 }
 ```
 </div>
@@ -356,14 +366,15 @@
 }
 ```
 
-#### 실패 - 404 그룹 id Not Found
+#### 실패 - 404 Not Found
 ``` json
 {
     "status": 404,
     "success": false,
-    "message": "Not Found"
+    "message": "잘못된 그룹 id입니다."
 }
 ```
+
 #### 실패 - 400 Bad Request
 ``` json
 {
@@ -456,14 +467,15 @@
 }
 ```
 
-#### 실패 - 404 id Not Found
+#### 실패 - 404 Not Found
 ``` json
 {
     "status": 404,
     "success": false,
-    "message": "Not Found"
+    "message": "잘못된 그룹 id입니다."
 }
 ```
+
 #### 실패 - 400 Bad Request
 ``` json
 {
