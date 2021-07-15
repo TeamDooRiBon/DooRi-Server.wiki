@@ -33,8 +33,8 @@
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
 | `title` | `String` | 일정 제목 |
-| `startTime`| `Date` | 일정 시작 시각 |
-| `endTime` | `Date` | 일정 끝 시각 |
+| `startTime`| `String` | 일정 시작 시각 |
+| `endTime` | `String` | 일정 끝 시각 |
 | `location` | `String` | 일정 위치 |
 | `memo` | `String` | 메모 |
 
@@ -236,8 +236,8 @@
 | Name | Type | Description |
 | :-----: | :-----: | :-----: |
 | `title` | `String` | 일정 제목 |
-| `startTime`| `Date` | 일정 시작 시각 |
-| `endTime` | `Date` | 일정 끝 시각 |
+| `startTime`| `String` | 일정 시작 시각 |
+| `endTime` | `String` | 일정 끝 시각 |
 | `location` | `String` | 일정 위치 |
 | `memo` | `String` | 메모 |
 
