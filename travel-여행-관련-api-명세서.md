@@ -327,6 +327,7 @@
 | `travelName` | `String` | 여행 이름 |
 | `startDatee` | `String` | 여행 시작 날짜 |
 | `endDate` | `String` | 여행 종료 날짜 |
+| `inviteCode` | `String` | 여행 참여 코드 |
 | `destination` | `String` | 목적지 |
 | `members` | `Array` | 멤버 이름, 프로필 이미지 저장 배열 |
 
@@ -341,6 +342,7 @@
         "travelName": "두리번 제주도 여행",
         "startDate": "2021-8-21-0:0",
         "endDate": "2021-8-24-0:0",
+        "inviteCode": "CGw9b4",
         "destination": "제주도",
         "members": [
             {
