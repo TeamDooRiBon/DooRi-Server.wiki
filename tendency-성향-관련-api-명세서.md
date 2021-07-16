@@ -8,7 +8,7 @@
 | GET | /tendency/question/:groupId | 성향테스트 카운팅 조회 | 성향 차이 조회 뷰 |
 | GET | /tendency/:groupId | 그룹 성향테스트 결과 전체 조회 | 성향 조회 뷰 |
 | POST | /tendency/:groupId | 성향테스트 결과 저장 | 성향테스트 뷰 |
-| GET | /tendency/result/main| 성향테스트 결과 조회 | 메인 성향테스트 뷰 |
+| POST | /tendency/result/main| 성향테스트 결과 조회 | 메인 성향테스트 뷰 |
 
 #### [GET] /tendency/question
 
@@ -1088,7 +1088,7 @@
 </div>
 </details>
 
-#### [GET] /tendency/result/main
+#### [POST] /tendency/result/main
 
 <details>
 <summary>명세서 보기</summary>
