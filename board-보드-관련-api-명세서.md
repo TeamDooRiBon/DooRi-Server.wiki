@@ -7,7 +7,7 @@
 | POST | /board/:groupId/:tag | 여행 보드 추가 | 여행 보드 추가 뷰 |
 | GET | /board/:groupId/:tag | 여행 보드 조회 | 태그별 여행 보드 조회 뷰 |
 | PATCH | /board/:groupId/:tag/:boardId | 여행 보드 수정 | 여행 보드 수정 뷰, 태그별 여행 보드 조회 뷰 |
-| DELETE | /board/:groupId/:tag/:boardId | 여행 보드 삭제 | 태그별 여행 보드 조회 뷰 |
+| DELETE | /board/:groupId/:tag/:boardId | 여행 보드 삭제 | 여행 보드 삭제, 태그별 여행 보드 조회 뷰 |
 
 #### tag
 | tag | 태그 | 
